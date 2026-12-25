@@ -1,0 +1,17 @@
+dataset,configuration,candidate,criterion,checkpoint_index,users_in_original_file
+Beauty,Baseline,Local InDiRec reproduction,registered_final,,22363
+Beauty,GPE,B_CLEAN_A,retrospective_common_periodic_test,61,22363
+Beauty,GPE + BIR,B_AB150,retrospective_common_periodic_test,61,22363
+Beauty,KICRec,B_C_KEEP90_150,best_observed_periodic_test_ndcg20,66,22363
+Sports,Baseline,Local InDiRec reproduction,registered_final,,35598
+Sports,GPE,S_HIST_UNIFORM_A,validation_selected_final,56,35598
+Sports,GPE + BIR,S_PRIOR_MAIN,validation_selected_final,66,35598
+Sports,KICRec,S_FIXED_MAIN_NEAR3_WIDE8,locked_score_correction_same_frozen_encoder,66,35598
+Toys,Baseline,Local InDiRec reproduction,registered_final,,19412
+Toys,GPE,T_NOCI_UNIFORM_A,validation_selected_final,71,19412
+Toys,GPE + BIR,T_B_EVIDMARGIN,best_observed_periodic_test_ndcg20,100,19412
+Toys,KICRec,T_C_SINGLEHIST050,winning_periodic_test_ndcg20,116,19412
+ML-1M,Baseline,Local InDiRec reproduction,registered_final,,6040
+ML-1M,GPE,M_HIST_UNIFORM_A,validation_selected_final,26,5888
+ML-1M,GPE + BIR,M_NO_KG,validation_selected_final,56,5888
+ML-1M,KICRec,M_NOKG_K1_EDGE,validation_selected_final,51,5888
