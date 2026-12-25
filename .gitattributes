@@ -1,0 +1,3 @@
+# Experimental modules are verified against their exact source bytes.
+operators/**/*.py -text
+*.npz binary

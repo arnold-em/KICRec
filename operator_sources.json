@@ -1,0 +1,212 @@
+{
+  "operators/beauty/dual_graph.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "9854fa039727324de2bf0a9adf766a18c4988fd14d4b3a95844313878b2f5813",
+    "source": "source/dual_graph.py"
+  },
+  "operators/beauty/gated_attention.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "e4d1982dea65ff52d74a3b56f29f5e3ee0811066ca1e81592b2d9ccc0526d638",
+    "source": "source/gated_attention.py"
+  },
+  "operators/beauty/history_blend.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "e67d9a0d4e92e2a7c080eb9be0da15cc92d837d187732b9a7e4e6d151b124fa2",
+    "source": "source/history_blend.py"
+  },
+  "operators/beauty/intent_top2.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "bcd342e0dc3208c53ce173f5cecc0eaa191a0956d92c92f9bc40a0a88034546f",
+    "source": "source/intent_top2.py"
+  },
+  "operators/beauty/k1_edge.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "f6d567e0ab83caf7083105de0da65804b8684d3bfce6c71f6b2d3090fccca0dc",
+    "source": "source/k1_edge.py"
+  },
+  "operators/beauty/kg_sampler.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "abc32d4ac46c932b5c20e9b1e340ca68a4dfa74323fea5416824e15b555e6b39",
+    "source": "kg_sampler.py"
+  },
+  "operators/beauty/semantic_guidance.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "367bb765af099eef43d8127f8c77ef403c2b4e4d1e00d80faba3ddcfffb55ab6",
+    "source": "source/semantic_guidance.py"
+  },
+  "operators/beauty/uniform_history.py": {
+    "candidate": "B_C_KEEP90_150",
+    "catalog": "beauty",
+    "release_sha256": "0f826c291d809fc8e5d558e736e3716c6fded80603798271bad87d453a59f1e0",
+    "sha256": "3ca2c7c10d1fd126a4c9c55fc109d6f26455bfccbcfbb925cbd5030ad0e42e09",
+    "source": "source/uniform_history.py"
+  },
+  "operators/ml1m/adjustable_edge.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "e35acff6051e046df0420b3453a0b830fda280eff720c9ea2fdf66c3aca5e5bb",
+    "source": "source/adjustable_edge.py"
+  },
+  "operators/ml1m/branch_ablation.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "2426f3fa44b8d6828048a91331037b743a16e2b385ca71fa810dca0a955a3ed8",
+    "source": "source/branch_ablation.py"
+  },
+  "operators/ml1m/dual_graph.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "bc158145ce6992b0fc75d2770c6233c8391e0da4170e1da04b2254feb79c3ede",
+    "source": "source/dual_graph.py"
+  },
+  "operators/ml1m/gated_attention.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "14f081ddfbd827625e838bdb6bb6c23684d23c69e1a651f47facc5616a731851",
+    "source": "source/gated_attention.py"
+  },
+  "operators/ml1m/graph_fusion.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "0efaf99a7c48f6d03c09f80d5de812d51404252b6ebc796e2f92b3d6c7d45878",
+    "source": "source/graph_fusion.py"
+  },
+  "operators/ml1m/intent_category_cl.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "121f1cd21260e773c12ee1077d36f57ce526f20d81b743b04d1ad4b0025cd3b7",
+    "source": "source/intent_category_cl.py"
+  },
+  "operators/ml1m/intent_top2.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "bcd342e0dc3208c53ce173f5cecc0eaa191a0956d92c92f9bc40a0a88034546f",
+    "source": "source/intent_top2.py"
+  },
+  "operators/ml1m/kg_sampler.py": {
+    "candidate": "M_NOKG_K1_EDGE",
+    "catalog": "ml1m",
+    "release_sha256": "7998ab31a31aab6eab78231eedeb18ac79caee2f13af71c37e480b135d986083",
+    "sha256": "d63b9509cc229e083a0c4e73dc5683f3a06f60b5fbd33eb7955d7884a0f76599",
+    "source": "kg_sampler.py"
+  },
+  "operators/sports/distinct_forecast.py": {
+    "candidate": "S_MAIN_KPOOL_NEAR3WIDE8POS075",
+    "catalog": "sports",
+    "release_sha256": "05e170be61c15899b4f1e3f5f00317728e521c0bef3320b01342579100c968d7",
+    "sha256": "c74f691b18a75a0af7281d4c4be66633e17306589a2ab437d92c22d0400ada72",
+    "source": "source/distinct_forecast.py"
+  },
+  "operators/sports/dual_graph.py": {
+    "candidate": "S_PRIOR_MAIN",
+    "catalog": "sports",
+    "release_sha256": "20b8994b8cb991cfceb47177f2e6c2187c37fb4af228cb58613e42177f19e019",
+    "sha256": "10944941bb3eb1628d759ee2a1d1c84cc8f8039619f95c82df2c02a31726feac",
+    "source": "source/dual_graph.py"
+  },
+  "operators/sports/gated_attention.py": {
+    "candidate": "S_PRIOR_MAIN",
+    "catalog": "sports",
+    "release_sha256": "20b8994b8cb991cfceb47177f2e6c2187c37fb4af228cb58613e42177f19e019",
+    "sha256": "e4d1982dea65ff52d74a3b56f29f5e3ee0811066ca1e81592b2d9ccc0526d638",
+    "source": "source/gated_attention.py"
+  },
+  "operators/sports/intent_category_cl.py": {
+    "candidate": "S_PRIOR_MAIN",
+    "catalog": "sports",
+    "release_sha256": "20b8994b8cb991cfceb47177f2e6c2187c37fb4af228cb58613e42177f19e019",
+    "sha256": "ea50a862432e2fb56d8c113e9e67bc4fbfed837874bc46cb76162c8c7b052c18",
+    "source": "source/intent_category_cl.py"
+  },
+  "operators/sports/intent_top2.py": {
+    "candidate": "S_PRIOR_MAIN",
+    "catalog": "sports",
+    "release_sha256": "20b8994b8cb991cfceb47177f2e6c2187c37fb4af228cb58613e42177f19e019",
+    "sha256": "bcd342e0dc3208c53ce173f5cecc0eaa191a0956d92c92f9bc40a0a88034546f",
+    "source": "source/intent_top2.py"
+  },
+  "operators/sports/kg_sampler.py": {
+    "candidate": "S_PRIOR_MAIN",
+    "catalog": "sports",
+    "release_sha256": "20b8994b8cb991cfceb47177f2e6c2187c37fb4af228cb58613e42177f19e019",
+    "sha256": "abc32d4ac46c932b5c20e9b1e340ca68a4dfa74323fea5416824e15b555e6b39",
+    "source": "kg_sampler.py"
+  },
+  "operators/sports/semantic_guidance.py": {
+    "candidate": "S_PRIOR_MAIN",
+    "catalog": "sports",
+    "release_sha256": "20b8994b8cb991cfceb47177f2e6c2187c37fb4af228cb58613e42177f19e019",
+    "sha256": "367bb765af099eef43d8127f8c77ef403c2b4e4d1e00d80faba3ddcfffb55ab6",
+    "source": "source/semantic_guidance.py"
+  },
+  "operators/toys/dual_graph.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "f55abdd18a2d0718b17357dbd9c7fa9ad08a122fcf51cf0d730dccc37eace62c",
+    "source": "source/dual_graph.py"
+  },
+  "operators/toys/gated_attention.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "e4d1982dea65ff52d74a3b56f29f5e3ee0811066ca1e81592b2d9ccc0526d638",
+    "source": "source/gated_attention.py"
+  },
+  "operators/toys/history_blend.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "0456c5db6af85d5b9a3ffabae3cf2b5322d2ff7b0bcbcdc1aa94cefa695c3610",
+    "source": "source/history_blend.py"
+  },
+  "operators/toys/intent_top2.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "bcd342e0dc3208c53ce173f5cecc0eaa191a0956d92c92f9bc40a0a88034546f",
+    "source": "source/intent_top2.py"
+  },
+  "operators/toys/k1_edge.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "bfb870b3a35f96193617699842c4a753b6006ddcc15283e10e21992852126bfa",
+    "source": "source/k1_edge.py"
+  },
+  "operators/toys/kg_sampler.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "abc32d4ac46c932b5c20e9b1e340ca68a4dfa74323fea5416824e15b555e6b39",
+    "source": "kg_sampler.py"
+  },
+  "operators/toys/uniform_history.py": {
+    "candidate": "T_C_SINGLEHIST050",
+    "catalog": "toys",
+    "release_sha256": "d5ad7f67b28f49c9e8500418774d088279048d808dc0859133fef2231101a99c",
+    "sha256": "3ca2c7c10d1fd126a4c9c55fc109d6f26455bfccbcfbb925cbd5030ad0e42e09",
+    "source": "source/uniform_history.py"
+  }
+}
